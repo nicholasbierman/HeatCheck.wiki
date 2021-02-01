@@ -5,4 +5,6 @@
 ### 3. Filter by custom metrics (how many players shoot > 55% from the top of the key, etc.)
 
 ### 4. MORE DATA
-* NCAA
+* G-League / players on two-way contracts
+* NCAA 
+* WNBA
