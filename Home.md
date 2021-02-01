@@ -4,4 +4,4 @@
 
 ## [Feature List](https://github.com/nicholasbierman/HeatCheck/wiki/MVP-Feature-List)
 
-## [Stretch Goals/Bonus Features]
+## [Stretch Goals/Bonus Features](https://github.com/nicholasbierman/HeatCheck/wiki/Bonus-Features)
