@@ -1,1 +1,1 @@
-# 1. 
+### 1. When a user creates a custom shot chart, HeatCheck tells them which active NBA player's performance most closely resembles the provided information. 
