@@ -6,4 +6,3 @@
 
     `teams[1] = { id: 1, full_name: 'Golden State Warriors', nickname: 'Warriors', city: 'Golden State' }`
 
-``
