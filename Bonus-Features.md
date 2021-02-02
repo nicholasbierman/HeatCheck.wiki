@@ -8,3 +8,5 @@
 * G-League / players on two-way contracts
 * NCAA 
 * WNBA
+
+### 5. Clicking on an individual shot takes you to a video of that shot 
