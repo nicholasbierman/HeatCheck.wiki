@@ -5,3 +5,5 @@ example.) `players[stephen_curry] = { id: 1, first_name: 'Stephen', last_name: '
 `teams: [team_id: { full_name: 'String', abbreviation: 'String', nickname: 'String', city: 'String', }]`
 
 example.) `teams[1] = { id: 1, full_name: 'Golden State Warriors', nickname: 'Warriors', city: 'Golden State' }`
+
+`
