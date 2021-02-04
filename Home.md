@@ -14,4 +14,5 @@
 
 ## [Routes](https://github.com/nicholasbierman/HeatCheck/wiki/Routes)
 
+## [Technologies Used]
 
