@@ -8,9 +8,9 @@ All Routes
 - TeamFilter
 - PlayerFilter
 - Court
-** CourtTitle
-** FrequencyMeter
-** HeatMeter
+     1. CourtTitle
+     2. FrequencyMeter
+     3. HeatMeter
 
 
 `/charts/compare`
