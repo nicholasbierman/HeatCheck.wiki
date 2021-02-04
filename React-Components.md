@@ -1,6 +1,6 @@
 All Routes
-1. NavBar
-2. Footer
+- NavBar
+- Footer
 * FooterStackIcons
 * FooterPersonalIcons
 
@@ -8,9 +8,9 @@ All Routes
 - TeamFilter
 - PlayerFilter
 - Court
-* CourtTitle
-* FrequencyMeter
-* HeatMeter
+** CourtTitle
+** FrequencyMeter
+** HeatMeter
 
 
 `/charts/compare`
